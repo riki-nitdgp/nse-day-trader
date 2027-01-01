@@ -1,0 +1,16 @@
+{
+ "2027-01-01": {
+  "value": 999308,
+  "start": 1000000,
+  "pct": -0.07,
+  "open": [
+   "ABBOTINDIA bought 27415, now 27360"
+  ],
+  "waiting": [
+   "FORCEMOT",
+   "MEESHO",
+   "EICHERMOT"
+  ],
+  "closed": 0
+ }
+}

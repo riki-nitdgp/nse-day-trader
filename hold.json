@@ -1,0 +1,30 @@
+{
+ "start": "2027-01-01",
+ "money": 10000,
+ "holdings": [
+  {
+   "symbol": "NIFTYBEES",
+   "qty": 17,
+   "fill": 287.42,
+   "charges": 0.91
+  },
+  {
+   "symbol": "GOLDBEES",
+   "qty": 49,
+   "fill": 101.83,
+   "charges": 0.93
+  }
+ ],
+ "cash": 122.35,
+ "days": [
+  {
+   "day": "2027-01-01",
+   "close": {
+    "NIFTYBEES": 289.3,
+    "GOLDBEES": 101.77
+   },
+   "account": 10027.18,
+   "pnl": 27.18
+  }
+ ]
+}

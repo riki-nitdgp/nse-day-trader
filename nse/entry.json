@@ -1,0 +1,20 @@
+{
+  "created_by": "nse-entry",
+  "symbol": "RELIANCE",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2027-01-01",
+  "status": "triggered",
+  "time": "9:55 AM",
+  "bar_index": 7,
+  "price": 1229.7,
+  "level": 1226.0,
+  "interval": "5m",
+  "opening_range": {
+    "high": 1226.0,
+    "low": 1220.2,
+    "minutes": 15
+  },
+  "checked_at": "2027-01-01T09:56:00+05:30",
+  "reason": "the 09:50 bar closed above the level"
+}

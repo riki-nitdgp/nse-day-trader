@@ -1,0 +1,32 @@
+{
+  "prices": {
+    "ICICIBANK": 1633.8,
+    "ETERNAL": 415.3,
+    "ACUTAAS": 4266.0,
+    "BHARTIARTL": 1973.0,
+    "RELIANCE": 1229.7
+  },
+  "detail": {
+    "ICICIBANK": {
+      "time": "2027-01-01T09:36:00+05:30",
+      "prev_close": 1627.0
+    },
+    "ETERNAL": {
+      "time": "2027-01-01T09:41:00+05:30",
+      "prev_close": 416.15
+    },
+    "ACUTAAS": {
+      "time": "2027-01-01T09:46:00+05:30",
+      "prev_close": 4252.9
+    },
+    "BHARTIARTL": {
+      "time": "2027-01-01T09:51:00+05:30",
+      "prev_close": 1960.0
+    },
+    "RELIANCE": {
+      "time": "2027-01-01T09:56:00+05:30",
+      "prev_close": 1226.0
+    }
+  },
+  "as_of": "2027-01-01T09:56:00+05:30"
+}

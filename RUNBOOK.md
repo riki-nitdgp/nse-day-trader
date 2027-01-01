@@ -14,6 +14,9 @@ if merged, main). Plan: paper/PLAN.md. Rules are NOT changed during the test; on
    Swing account: fetch('/api/lab/swing') -> .paper (counts, account, trades).
 6. Back up: copy journal.json, journal.md and nse/ from work to branch paper-journal of the skill repo and push.
 7. Report to Riki, short: today's trades with profit or loss and why each closed, total so far, the Nifty over the same days, the swing account,
-   any tool problem found and what was fixed. Never call ten days proof. Goal he stated on 1 Jan: Rs 1,000 a day from Rs 10,000 (count days reaching it yourself: the tool's line counts Rs 2,000); he is a beginner. Pretend money Rs 10,000 per account; this replaces any Rs 1,00,000 or Rs 2,000 in the scheduled messages.
+   any tool problem found and what was fixed. Never call ten days proof. Goal he stated on 1 Jan: Rs 1,000 a day from Rs 10,000 (since v1.3.0 the tool counts them itself); he is a beginner. Pretend money Rs 10,000 per account; this replaces any Rs 1,00,000 or Rs 2,000 in the scheduled messages.
    After the tenth day: a summary with the full table.
 No real orders, ever, from this run.
+
+Since v1.3.0 the tools have loss pauses. They are switched OFF in work/nse/config.json (three keys at 0) because the test's rules were fixed first. Do not switch them on before 14 January.
+work/hold.json (account C) and work/swing.json (swing log) hold one entry per day: add the day's entry, and copy both in step 6. NIFTYBEES/GOLDBEES bars: fetch('/api/x/bars?sym=X&interval=5m'), mark at the last bar's close (daily bars are not served for them).

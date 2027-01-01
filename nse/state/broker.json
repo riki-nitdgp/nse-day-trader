@@ -1,0 +1,145 @@
+{
+  "orders": [
+    {
+      "at": "2027-01-01T09:36:00+05:30",
+      "date": "2027-01-01",
+      "status": "approved",
+      "symbol": "ICICIBANK",
+      "side": "BUY",
+      "qty": 4,
+      "paper": true,
+      "fingerprint": "662e2fc5f997eff6",
+      "kind": "entry",
+      "max_loss": 32.13,
+      "reply": "yes"
+    },
+    {
+      "at": "2027-01-01T09:36:00+05:30",
+      "date": "2027-01-01",
+      "status": "placed",
+      "symbol": "ICICIBANK",
+      "side": "BUY",
+      "qty": 4,
+      "paper": true,
+      "fingerprint": "662e2fc5f997eff6",
+      "kind": "entry",
+      "max_loss": 32.13,
+      "broker_id": "PAPER-1"
+    },
+    {
+      "at": "2027-01-01T09:41:00+05:30",
+      "date": "2027-01-01",
+      "status": "approved",
+      "symbol": "ETERNAL",
+      "side": "BUY",
+      "qty": 18,
+      "paper": true,
+      "fingerprint": "4d3f0ba80db9f7ed",
+      "kind": "entry",
+      "max_loss": 24.12,
+      "reply": "yes"
+    },
+    {
+      "at": "2027-01-01T09:41:00+05:30",
+      "date": "2027-01-01",
+      "status": "placed",
+      "symbol": "ETERNAL",
+      "side": "BUY",
+      "qty": 18,
+      "paper": true,
+      "fingerprint": "4d3f0ba80db9f7ed",
+      "kind": "entry",
+      "max_loss": 24.12,
+      "broker_id": "PAPER-2"
+    },
+    {
+      "at": "2027-01-01T09:46:00+05:30",
+      "date": "2027-01-01",
+      "status": "filled",
+      "symbol": "ICICIBANK",
+      "side": "BUY",
+      "qty": 4,
+      "paper": true,
+      "price": 1633.8
+    },
+    {
+      "at": "2027-01-01T09:51:00+05:30",
+      "date": "2027-01-01",
+      "status": "filled",
+      "symbol": "ETERNAL",
+      "side": "BUY",
+      "qty": 18,
+      "paper": true,
+      "price": 414.65
+    },
+    {
+      "at": "2027-01-01T09:56:00+05:30",
+      "date": "2027-01-01",
+      "status": "filled",
+      "symbol": "ETERNAL",
+      "side": "SELL",
+      "qty": 18,
+      "paper": true,
+      "price": 417.1,
+      "pnl": 36.15
+    },
+    {
+      "at": "2027-01-01T09:56:00+05:30",
+      "date": "2027-01-01",
+      "status": "approved",
+      "symbol": "RELIANCE",
+      "side": "BUY",
+      "qty": 2,
+      "paper": true,
+      "fingerprint": "59971c145cef83bc",
+      "kind": "entry",
+      "max_loss": 15.79,
+      "reply": "yes"
+    },
+    {
+      "at": "2027-01-01T09:56:00+05:30",
+      "date": "2027-01-01",
+      "status": "placed",
+      "symbol": "RELIANCE",
+      "side": "BUY",
+      "qty": 2,
+      "paper": true,
+      "fingerprint": "59971c145cef83bc",
+      "kind": "entry",
+      "max_loss": 15.79,
+      "broker_id": "PAPER-3"
+    },
+    {
+      "at": "2027-01-01T10:06:00+05:30",
+      "date": "2027-01-01",
+      "status": "filled",
+      "symbol": "RELIANCE",
+      "side": "BUY",
+      "qty": 2,
+      "paper": true,
+      "price": 1227.2
+    },
+    {
+      "at": "2027-01-01T10:51:00+05:30",
+      "date": "2027-01-01",
+      "status": "filled",
+      "symbol": "RELIANCE",
+      "side": "SELL",
+      "qty": 2,
+      "paper": true,
+      "price": 1222.4,
+      "pnl": -12.19
+    },
+    {
+      "at": "2027-01-01T14:01:00+05:30",
+      "date": "2027-01-01",
+      "status": "filled",
+      "symbol": "ICICIBANK",
+      "side": "SELL",
+      "qty": 4,
+      "paper": true,
+      "price": 1626.6,
+      "pnl": -35.73
+    }
+  ]
+}

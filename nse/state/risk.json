@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-01",
+  "checked_at": "2027-01-01T09:56:00+05:30",
+  "paper": true,
+  "results": [
+    {
+      "index": 1,
+      "symbol": "RELIANCE",
+      "side": "BUY",
+      "qty": 2,
+      "kind": "entry",
+      "verdict": "PASS",
+      "max_loss": 15.79,
+      "reasons": [],
+      "warnings": [],
+      "info": [
+        "loss at the stop ₹15.79 (₹13.20 price + ₹2.59 charges), limit ₹100",
+        "reward:risk after charges 1.51, minimum 1",
+        "today before this: 2 of 3 trades, ₹56.25 of ₹300 daily loss"
+      ],
+      "fingerprint": "59971c145cef83bc"
+    }
+  ],
+  "warnings": [],
+  "blocked": 0
+}

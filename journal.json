@@ -1,1 +1,67 @@
-{"days": []}
+{
+  "days": [
+    {
+      "day": "2027-01-01",
+      "stocks": 224,
+      "trades": [
+        {
+          "symbol": "ICICIBANK",
+          "qty": 4,
+          "fill": 1633.8,
+          "stop": 1627.5,
+          "target": 1646.4,
+          "exit": 1626.6,
+          "exit_why": "stop",
+          "charges": 6.93,
+          "pnl": -35.73,
+          "r_net": -1.11
+        },
+        {
+          "symbol": "ETERNAL",
+          "qty": 18,
+          "fill": 414.65,
+          "stop": 414.4,
+          "target": 417.1,
+          "exit": 417.1,
+          "exit_why": "target",
+          "charges": 7.95,
+          "pnl": 36.15,
+          "r_net": 1.5
+        },
+        {
+          "symbol": "RELIANCE",
+          "qty": 2,
+          "fill": 1227.2,
+          "stop": 1223.1,
+          "target": 1242.9,
+          "exit": 1222.4,
+          "exit_why": "stop",
+          "charges": 2.59,
+          "pnl": -12.19,
+          "r_net": -0.77
+        }
+      ],
+      "never_filled": [],
+      "skipped": [
+        {
+          "at": "09:46",
+          "symbol": "ACUTAAS",
+          "skipped_by": "size",
+          "why": "No order: one share at ₹4,266.00 is over your cash limit."
+        },
+        {
+          "at": "09:51",
+          "symbol": "BHARTIARTL",
+          "skipped_by": "size",
+          "why": "No order: one share at ₹1,973.00 is over your cash limit."
+        }
+      ],
+      "charges": 17.47,
+      "net": -11.77,
+      "account": 9988.23,
+      "nifty_pct": 0.14,
+      "version": "1.3.0",
+      "problems": []
+    }
+  ]
+}
