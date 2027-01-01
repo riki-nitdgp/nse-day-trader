@@ -19,7 +19,6 @@
   "blocked": [],
   "charges": {},
   "extra_holidays": {},
-  "live_without_proof": false,
   "pause_after_losses": 3,
   "max_weekly_loss_pct": 5,
   "max_monthly_loss_pct": 10,

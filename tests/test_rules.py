@@ -110,7 +110,9 @@ class Cli(unittest.TestCase):
         self.plan(); self.assertEqual(self.tk("show", now="10:01")[0], 0); self.assertEqual(self.tk("show", now="10:02")[0], 1)
         d = nse.read_json("nse/orders.json"); d["orders"][0]["qty"] = 60; nse.write_json("nse/orders.json", d); self.assertIn("not checked", self.tk("approve", "--index", "1", "--reply", "yes")[1])
     def test_paper_never_leaks_into_live(self):
-        self.plan(); self.tk("approve", "--index", "1", "--reply", "yes"); self.tk("paper", "--index", "1"); self.tk("paper-update", "--offline", FX, now="15:20"); nse.write_json("nse/config.json", {"paper": False, "live_without_proof": True})
+        self.plan(); self.tk("approve", "--index", "1", "--reply", "yes"); self.tk("paper", "--index", "1"); self.tk("paper-update", "--offline", FX, now="15:20")
+        nse.write_json("nse/state/paper.json", {"trades": [{"status": "closed", "pnl": 1.0}] * nse.PROOF_TRADES})
+        nse.write_json("nse/config.json", {"paper": False})
         self.assertIn("between paper and live", self.tk("show")[1]); rc, out = self.go(risk); self.assertEqual(rc, 0); self.assertIn("0 of 3 trades, ₹0 of", out); self.assertFalse(os.path.exists("nse/portfolio.json"))
         self.assertEqual(self.tk("paper", "--index", "1")[0], "ERR"); self.assertEqual(self.tk("result", "--index", "1", "--status", "placed")[0], "ERR"); self.tk("approve", "--index", "1", "--reply", "yes"); self.assertEqual(self.tk("result", "--index", "1", "--status", "placed", "--filled-qty", "61")[0], "ERR")
         self.assertEqual(self.tk("result", "--index", "1", "--status", "placed", "--filled-qty", "61", "--filled-price", "1223.5")[0], 0); self.assertEqual(nse.read_json("nse/portfolio.json")["positions"][0], {"symbol": "RELIANCE", "qty": 61, "avg_price": 1223.5})

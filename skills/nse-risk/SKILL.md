@@ -37,8 +37,8 @@ traded less. They limit damage, they do not make a losing method win. Never help
 
 If `/nse-events` has an event for the stock today, the check repeats it as a warning.
 
-Real money (`"paper": false`) is blocked until the paper book holds 50 finished trades with a profit after charges. Never suggest
-`live_without_proof` as a way around it; if the user asks for it, say what their paper record shows first.
+Real money (`"paper": false`) is blocked until the paper book holds 50 finished trades with a profit after charges. There is no
+configuration override. If the user asks for one, say what their paper record shows and keep the account on paper.
 
 ## Steps
 

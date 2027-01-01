@@ -32,4 +32,3 @@ Set the rules when you are calm, and do not loosen them in the middle of a tradi
 | `max_one_stock_pct` / `max_one_sector_pct` / `max_total_risk_pct` | 20 / 35 / 6 | `/nse-portfolio` limits: rules of thumb, not tested results |
 | `extra_holidays` | `{}` | Sudden NSE holidays, `{"YYYY-MM-DD": "reason"}` |
 | `paper` | true | Paper account |
-| `live_without_proof` | false | Real money stays blocked until 50 finished paper trades show a profit after charges |

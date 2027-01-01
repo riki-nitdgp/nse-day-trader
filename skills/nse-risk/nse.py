@@ -61,7 +61,7 @@ DEFAULTS = {
     "max_trades_per_day": 3, "max_orders_per_day": 10, "min_reward_risk": 1.0, "require_stop": True,
     "no_entries_before": "09:30", "no_entries_after": "14:30", "flat_by": "15:05",
     "slippage_pct": 0.05, "broker": "dhan", "paper": True, "blocked": [], "allow_short": False,
-    "charges": {}, "extra_holidays": {}, "live_without_proof": False,
+    "charges": {}, "extra_holidays": {},
     "pause_after_losses": 3, "max_weekly_loss_pct": 5, "max_monthly_loss_pct": 10, "daily_goal_inr": 1000, "charges_warn_pct": 25,
     "max_one_stock_pct": 20, "max_one_sector_pct": 35, "max_total_risk_pct": 6,
 }

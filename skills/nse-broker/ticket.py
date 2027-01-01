@@ -61,7 +61,7 @@ def parse_yes(reply, order, others=()):
     """Is this an explicit yes for THIS one order? -> (ok, why)"""
     raw = (reply or "").strip()
     words = re.findall(r"[a-z']+", raw.lower())
-    if not words or words[0] not in ("yes", "y"):
+    if not words or words[0] != "yes":
         return False, "only a reply that starts with \"yes\" counts (not ok, sure, haan, go ahead)"
     if "?" in raw:
         return False, "the reply is a question"

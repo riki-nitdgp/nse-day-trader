@@ -38,7 +38,7 @@ class Proof(unittest.TestCase):
         live = {"paper": False}
         for b in (None, self.book(49, 10), self.book(50, 0), self.book(80, -5)): self.assertIn("proof:", why(verdict(cfg=live, book=b)))
         self.assertEqual(verdict(cfg=live, book=self.book(50, 1))["verdict"], "PASS"); self.assertEqual(verdict(book=None)["verdict"], "PASS")
-        self.assertEqual(verdict(cfg=dict(live, live_without_proof=True))["verdict"], "PASS"); self.assertIn("proof:", why(verdict(cfg=dict(live, live_without_proof="yes"))))
+        for value in (True, "yes"): self.assertIn("proof:", why(verdict(cfg=dict(live, live_without_proof=value))))
 
     def test_getting_out_is_never_locked(self):
         o = order(side="SELL", order_type="MARKET", price=None, stop_loss=None, target=None); pf = {"cash": 0, "positions": [{"symbol": "RELIANCE", "qty": 61, "avg_price": 1200}]}

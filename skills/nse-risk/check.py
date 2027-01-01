@@ -94,7 +94,7 @@ def loss_pause(done, cfg, now):
 
 def proof_missing(book, cfg):
     """Why real money is not allowed yet, or None. The paper record has to exist and to be in profit after charges."""
-    if cfg["paper"] or cfg.get("live_without_proof") is True:
+    if cfg["paper"]:
         return None
     done = [t for t in (book or {}).get("trades", []) if t.get("status") == "closed"]
     net = sum(nse.num(t.get("pnl")) or 0 for t in done)

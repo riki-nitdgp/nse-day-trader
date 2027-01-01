@@ -153,8 +153,8 @@ class Money(unittest.TestCase):
 
 class Broker(unittest.TestCase):
     def test_yes(self):
-        for t in ("yes", "Yes, buy 61 RELIANCE", "y", "yes at 1,223.50"): self.assertTrue(ticket.parse_yes(t, order(), ["RELIANCE", "TCS"])[0], t)
-        for t in ("", "ok", "sure", "haan", "yes?", "yes to all", "yes but wait", "yes 100", "yes TCS", "go", "no", "yesterday"): self.assertFalse(ticket.parse_yes(t, order(), ["RELIANCE", "TCS"])[0], t)
+        for t in ("yes", "Yes, buy 61 RELIANCE", "yes at 1,223.50"): self.assertTrue(ticket.parse_yes(t, order(), ["RELIANCE", "TCS"])[0], t)
+        for t in ("", "ok", "sure", "haan", "y", "yes?", "yes to all", "yes but wait", "yes 100", "yes TCS", "go", "no", "yesterday"): self.assertFalse(ticket.parse_yes(t, order(), ["RELIANCE", "TCS"])[0], t)
     def trade(self, **k): return dict({"id": 1, "symbol": "RELIANCE", "date": "2026-12-31", "qty": 61, "order_type": "LIMIT", "price": 1223.5, "stop": 1219.3, "target": 1231.9, "max_loss": 329.8,
                                  "flat_by": "15:05", "placed_at": nse.stamp(at("09:46")), "status": "waiting"}, **k)
     def test_paper_on_the_real_day(self):
